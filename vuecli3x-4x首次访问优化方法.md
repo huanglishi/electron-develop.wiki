@@ -1,5 +1,6 @@
 1.NGINX服务器配置：
- http{
+ ```
+http{
    # 开启gzip
     gzip on;
 	
@@ -25,6 +26,7 @@
     gzip_http_version 1.1;
 
  }
+```
 
 2. vue.config.js配置
 下载插件包：
